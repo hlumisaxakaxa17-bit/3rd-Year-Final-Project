@@ -1,0 +1,785 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\requestdonationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\requestdonationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\foodmatchresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\foodmatchresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\assignfoodmatchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\assignfoodmatchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\foodmatchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\foodmatchdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\interfaces\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\interfaces\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\admindashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\admindashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\updatedonationapprovaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\updatedonationapprovaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\services\\beneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\services\\beneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\interfaces\\ibeneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\interfaces\\ibeneficiaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\beneficiaryresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\beneficiaryresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\controllers\\beneficiarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\controllers\\beneficiarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\updatebeneficiarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\updatebeneficiarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\createbeneficiarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\createbeneficiarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\updatebeneficiaryverificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\updatebeneficiaryverificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\models\\beneficiary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\models\\beneficiary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\controllers\\drivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\controllers\\drivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\services\\driverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\services\\driverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\interfaces\\idriverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\interfaces\\idriverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\updatedriverdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\updatedriverdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\createdriverdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\createdriverdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\models\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\models\\driver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\controllers\\deliverycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\controllers\\deliverycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\services\\deliveryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\services\\deliveryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\interfaces\\ideliveryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\interfaces\\ideliveryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\updatedeliverydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\updatedeliverydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\deliverydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\deliverydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\foodrescue.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\foodrescue.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\foodrescue .api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\foodrescue .api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\interfaces\\irequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\interfaces\\irequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\models\\foodrescuecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\models\\foodrescuecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\updaterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\updaterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\createrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\createrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\updatedontationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\updatedontationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\controllers\\donationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\controllers\\donationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\services\\donationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\services\\donationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\interfaces\\idonationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\interfaces\\idonationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\createdonationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\createdonationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|c:\\users\\lulwando vicky\\source\\repos\\3rdyearproject\\foodrescuesystem\\foodrescuesystem\\foodrescue.api\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{709C59B4-7B59-C9BE-523B-0BADB4F1AB73}|FoodRescue.API\\FoodRescue.API.csproj|solutionrelative:foodrescue.api\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RequestDonationResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\RequestDonationResponseDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\RequestDonationResponseDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\RequestDonationResponseDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\RequestDonationResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T11:17:39.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Program.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Program.cs",
+              "RelativeToolTip": "FoodRescue.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T12:33:03.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FoodMatchResultDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\FoodMatchResultDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\FoodMatchResultDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\FoodMatchResultDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\FoodMatchResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T11:05:18.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AssignFoodMatchDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\AssignFoodMatchDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\AssignFoodMatchDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\AssignFoodMatchDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\AssignFoodMatchDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T11:04:55.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FoodMatchDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\FoodMatchDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\FoodMatchDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\FoodMatchDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\FoodMatchDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA5wCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T11:04:14.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IAdminService.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Interfaces\\IAdminService.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Interfaces\\IAdminService.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Interfaces\\IAdminService.cs",
+              "RelativeToolTip": "FoodRescue.API\\Interfaces\\IAdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:33:08.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Services\\AdminService.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Services\\AdminService.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Services\\AdminService.cs",
+              "RelativeToolTip": "FoodRescue.API\\Services\\AdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:33:34.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "FoodRescue.API\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAgwJgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:34:07.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminDashboardDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\AdminDashboardDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\AdminDashboardDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\AdminDashboardDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\AdminDashboardDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:59:53.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateDonationApprovalDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\UpdateDonationApprovalDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\UpdateDonationApprovalDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\UpdateDonationApprovalDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\UpdateDonationApprovalDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:51:07.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BeneficiaryService.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Services\\BeneficiaryService.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Services\\BeneficiaryService.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Services\\BeneficiaryService.cs",
+              "RelativeToolTip": "FoodRescue.API\\Services\\BeneficiaryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:40:18.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BeneficiaryResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\BeneficiaryResponseDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\BeneficiaryResponseDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\BeneficiaryResponseDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\BeneficiaryResponseDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:47:26.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IBeneficiaryService.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Interfaces\\IBeneficiaryService.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Interfaces\\IBeneficiaryService.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Interfaces\\IBeneficiaryService.cs",
+              "RelativeToolTip": "FoodRescue.API\\Interfaces\\IBeneficiaryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:39:39.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BeneficiaryController.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Controllers\\BeneficiaryController.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Controllers\\BeneficiaryController.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Controllers\\BeneficiaryController.cs",
+              "RelativeToolTip": "FoodRescue.API\\Controllers\\BeneficiaryController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAwwI0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:40:54.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UpdateBeneficiaryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\UpdateBeneficiaryDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\UpdateBeneficiaryDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\UpdateBeneficiaryDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\UpdateBeneficiaryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:39:01.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateBeneficiaryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\CreateBeneficiaryDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\CreateBeneficiaryDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\CreateBeneficiaryDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\CreateBeneficiaryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:38:30.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Models\\User.cs",
+              "RelativeToolTip": "FoodRescue.API\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:37:35.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateBeneficiaryVerificationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\UpdateBeneficiaryVerificationDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\UpdateBeneficiaryVerificationDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\UpdateBeneficiaryVerificationDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\UpdateBeneficiaryVerificationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:32:43.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Beneficiary.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Models\\Beneficiary.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Models\\Beneficiary.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Models\\Beneficiary.cs",
+              "RelativeToolTip": "FoodRescue.API\\Models\\Beneficiary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:30:37.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DriverController.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Controllers\\DriverController.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Controllers\\DriverController.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Controllers\\DriverController.cs",
+              "RelativeToolTip": "FoodRescue.API\\Controllers\\DriverController.cs",
+              "ViewState": "AgIAADcAAAAAmqiluTX+v5MAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:20:16.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DriverService.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Services\\DriverService.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Services\\DriverService.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Services\\DriverService.cs",
+              "RelativeToolTip": "FoodRescue.API\\Services\\DriverService.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAwwI8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:19:48.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IDriverService.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Interfaces\\IDriverService.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Interfaces\\IDriverService.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Interfaces\\IDriverService.cs",
+              "RelativeToolTip": "FoodRescue.API\\Interfaces\\IDriverService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:19:26.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UpdateDriverDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\UpdateDriverDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\UpdateDriverDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\UpdateDriverDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\UpdateDriverDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:18:56.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateDriverDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\CreateDriverDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\CreateDriverDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\CreateDriverDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\CreateDriverDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:18:24.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Driver.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Models\\Driver.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Models\\Driver.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Models\\Driver.cs",
+              "RelativeToolTip": "FoodRescue.API\\Models\\Driver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:17:38.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DeliveryService.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Services\\DeliveryService.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Services\\DeliveryService.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Services\\DeliveryService.cs",
+              "RelativeToolTip": "FoodRescue.API\\Services\\DeliveryService.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAowLAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:10:59.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IDeliveryService.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Interfaces\\IDeliveryService.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Interfaces\\IDeliveryService.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Interfaces\\IDeliveryService.cs",
+              "RelativeToolTip": "FoodRescue.API\\Interfaces\\IDeliveryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:10:29.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DeliveryController.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Controllers\\DeliveryController.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Controllers\\DeliveryController.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Controllers\\DeliveryController.cs",
+              "RelativeToolTip": "FoodRescue.API\\Controllers\\DeliveryController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAowIwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:11:39.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UpdateDeliveryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\UpdateDeliveryDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\UpdateDeliveryDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\UpdateDeliveryDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\UpdateDeliveryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:09:57.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DeliveryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\DeliveryDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\DeliveryDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\DeliveryDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\DeliveryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-23T10:09:21.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FoodRescue.API.csproj",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\FoodRescue.API.csproj",
+              "RelativeDocumentMoniker": "FoodRescue.API\\FoodRescue.API.csproj",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\FoodRescue.API.csproj",
+              "RelativeToolTip": "FoodRescue.API\\FoodRescue.API.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwCcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-23T09:57:58.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FoodRescue .API.csproj",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\FoodRescue .API.csproj",
+              "RelativeDocumentMoniker": "FoodRescue.API\\FoodRescue .API.csproj",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\FoodRescue .API.csproj",
+              "RelativeToolTip": "FoodRescue.API\\FoodRescue .API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-23T09:40:32.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IRequestService.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Interfaces\\IRequestService.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Interfaces\\IRequestService.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Interfaces\\IRequestService.cs",
+              "RelativeToolTip": "FoodRescue.API\\Interfaces\\IRequestService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T13:21:14.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FoodRescueContext.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Models\\FoodRescueContext.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Models\\FoodRescueContext.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Models\\FoodRescueContext.cs",
+              "RelativeToolTip": "FoodRescue.API\\Models\\FoodRescueContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T12:32:17.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CreateRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\CreateRequestDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\CreateRequestDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\CreateRequestDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\CreateRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T13:19:51.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UpdateRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\UpdateRequestDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\UpdateRequestDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\UpdateRequestDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\UpdateRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T13:20:29.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UpdateDontationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\UpdateDontationDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\UpdateDontationDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\UpdateDontationDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\UpdateDontationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T13:14:17.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "DonationController.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Controllers\\DonationController.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Controllers\\DonationController.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Controllers\\DonationController.cs",
+              "RelativeToolTip": "FoodRescue.API\\Controllers\\DonationController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T13:08:39.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DonationService.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Services\\DonationService.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Services\\DonationService.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Services\\DonationService.cs",
+              "RelativeToolTip": "FoodRescue.API\\Services\\DonationService.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAqwFgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T13:06:32.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IDonationService.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Interfaces\\IDonationService.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Interfaces\\IDonationService.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Interfaces\\IDonationService.cs",
+              "RelativeToolTip": "FoodRescue.API\\Interfaces\\IDonationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T13:05:43.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CreateDonationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\CreateDonationDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\CreateDonationDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\CreateDonationDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\CreateDonationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T13:05:08.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Services\\AuthService.cs",
+              "RelativeToolTip": "FoodRescue.API\\Services\\AuthService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T12:46:51.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FoodRescue.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T12:40:48.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T12:42:59.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "FoodRescue.API\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T12:46:11.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "FoodRescue.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T12:35:33.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "FoodRescue.API\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\Lulwando Vicky\\source\\repos\\3rdYearProject\\FoodRescueSystem\\FoodRescueSystem\\FoodRescue.API\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "FoodRescue.API\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-22T12:42:27.429Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

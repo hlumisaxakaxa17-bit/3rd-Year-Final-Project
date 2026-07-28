@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\FoodRescueSystem",
+    "\\FoodRescueSystem\\FoodRescue.API",
+    "\\FoodRescueSystem\\FoodRescue.API\\Controllers",
+    "\\FoodRescueSystem\\FoodRescue.API\\Interfaces",
+    "\\FoodRescueSystem\\FoodRescue.API\\Services"
+  ],
+  "SelectedNode": "\\FoodRescueSystem\\FoodRescue.API\\Controllers\\AuthController.cs",
+  "PreviewInSolutionExplorer": false
+}
